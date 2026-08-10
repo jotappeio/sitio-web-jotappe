@@ -28,17 +28,18 @@
         
         .header { text-align: center; margin-bottom: 30px; }
         
-        /* LOGO Y BRANDING OFICIAL EN VECTOR SVG */
+        /* LOGO OFICIAL */
         .brand-logo-container {
             margin-bottom: 16px;
             display: flex;
             justify-content: center;
             align-items: center;
         }
-        .main-logo-svg {
+        .main-logo-img {
             max-width: 160px;
             height: auto;
             filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.15));
+            border-radius: 8px;
         }
 
         h1 { font-size: clamp(1.5rem, 4.2vw, 2.4rem); font-weight: 900; letter-spacing: -0.5px; text-transform: uppercase; margin-bottom: 6px; line-height: 1.1; }
@@ -155,7 +156,7 @@
             th, td { padding: 8px 10px; font-size: 0.75rem; }
             .fecha-btn { padding: 8px 14px; font-size: 0.72rem; }
             .tabs { justify-content: flex-start; }
-            .main-logo-svg { max-width: 130px; }
+            .main-logo-img { max-width: 130px; }
         }
     </style>
 </head>
@@ -166,28 +167,7 @@
 
     <div class="header">
         <div class="brand-logo-container">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320" class="main-logo-svg">
-              <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
-                <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#ffffff" flood-opacity="0.2"/>
-              </filter>
-              <!-- Outer Shield Border -->
-              <path d="M150 10 L270 50 L270 180 C270 245 150 300 150 300 C150 300 30 245 30 180 L30 50 Z" fill="#0d1b2a" stroke="#ffffff" stroke-width="4" filter="url(#shadow)"/>
-              <!-- Red Shield Trim -->
-              <path d="M150 20 L258 56 L258 175 C258 234 150 286 150 286 C150 286 42 234 42 175 L42 56 Z" fill="#0b1e36" stroke="#d90429" stroke-width="3"/>
-              <!-- Mountain Peaks -->
-              <polygon points="150,28 195,85 172,85 215,118 85,118 128,85 105,85" fill="#d90429"/>
-              <polygon points="150,28 178,70 158,70 182,100 118,100 142,70 122,70" fill="#ffffff"/>
-              <!-- "CAMPEONATO" Banner -->
-              <rect x="55" y="125" width="190" height="26" rx="4" fill="#d90429"/>
-              <text x="150" y="143" fill="#ffffff" font-family="'Inter', Arial, sans-serif" font-weight="900" font-size="14" text-anchor="middle" letter-spacing="2">CAMPEONATO</text>
-              <!-- "NACIONAL ENDURO" Title -->
-              <text x="150" y="178" fill="#ffffff" font-family="'Inter', Arial, sans-serif" font-weight="900" font-size="18" text-anchor="middle" letter-spacing="1">NACIONAL ENDURO</text>
-              <!-- "CHILE" with Stars -->
-              <text x="150" y="208" fill="#d90429" font-family="'Inter', Arial, sans-serif" font-weight="900" font-size="16" text-anchor="middle" letter-spacing="3">★ CHILE ★</text>
-              <!-- FIM / FMC Badge -->
-              <rect x="75" y="222" width="150" height="28" rx="5" fill="#ffffff"/>
-              <text x="150" y="241" fill="#0d1b2a" font-family="'Inter', Arial, sans-serif" font-weight="900" font-size="12" text-anchor="middle" letter-spacing="2">FIM 2026 // FMC</text>
-            </svg>
+            <img src="assets/logo-enduro.png" alt="Campeonato Nacional Enduro Chile" class="main-logo-img">
         </div>
         <h1>Campeonato Nacional Enduro Chile</h1>
         <p class="subtitle">7ª y 8ª Fecha // FIM 2026</p>
