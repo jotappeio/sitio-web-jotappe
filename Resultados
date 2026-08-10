@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Resultados Enduro Las Palmas 2026 | Juan Pablo Díaz</title>
+    <style>
+        :root { --accent: #8fbc8f; --bg: #050505; --card-bg: #111111; --text: #ffffff; --border: #222222; }
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+        
+        body { 
+            background: var(--bg); 
+            font-family: 'Inter', system-ui, sans-serif; 
+            color: var(--text); 
+            min-height: 100vh; 
+            padding: 40px 20px;
+        }
+
+        .container { max-width: 1000px; margin: 0 auto; }
+        
+        .header { text-align: center; margin-bottom: 40px; }
+        .logo-box { display: inline-block; font-weight: 900; font-size: 1.8rem; color: var(--accent); border: 2px solid var(--accent); padding: 4px 14px; border-radius: 10px; margin-bottom: 15px; }
+        h1 { font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 900; letter-spacing: -1px; text-transform: uppercase; margin-bottom: 10px; }
+        .subtitle { color: #888; font-size: 0.85rem; letter-spacing: 3px; text-transform: uppercase; }
+
+        .back-btn {
+            display: inline-block; margin-bottom: 30px; color: var(--accent); text-decoration: none;
+            font-weight: 800; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px;
+            transition: 0.3s;
+        }
+        .back-btn:hover { color: #fff; }
+
+        /* NAVEGACIÓN POR CATEGORÍAS */
+        .tabs { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 30px; border-bottom: 1px solid var(--border); }
+        .tab-btn {
+            background: var(--card-bg); border: 1px solid var(--border); color: #aaa; padding: 12px 20px;
+            border-radius: 8px; font-weight: 800; font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase;
+            cursor: pointer; white-space: nowrap; transition: 0.3s;
+        }
+        .tab-btn.active, .tab-btn:hover { background: var(--accent); color: #000; border-color: var(--accent); }
+
+        /* TABLAS DE RESULTADOS */
+        .category-content { display: none; }
+        .category-content.active { display: block; }
+
+        .table-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; margin-bottom: 30px; }
+        .table-header { padding: 20px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+        .table-title { font-size: 1.1rem; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); }
+        
+        .table-container { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.85rem; }
+        th { background: #161616; padding: 14px 16px; color: #888; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; font-size: 0.7rem; border-bottom: 1px solid var(--border); }
+        td { padding: 14px 16px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        tr:last-child td { border-bottom: none; }
+        tr:hover td { background: rgba(255,255,255,0.02); }
+
+        .pos-1 { color: var(--accent); font-weight: 900; }
+        .total-time { font-weight: 900; color: #fff; }
+
+        .footer { text-align: center; margin-top: 50px; font-size: 0.65rem; color: #444; letter-spacing: 3px; text-transform: uppercase; font-weight: 800; }
+
+        @media (max-width: 600px) {
+            body { padding: 20px 10px; }
+            th, td { padding: 10px 12px; font-size: 0.75rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <a href="index.html" class="back-btn">← Volver al Sitio</a>
+
+    <div class="header">
+        <div class="logo-box">J</div>
+        <h1>Resultados Oficiales</h1>
+        <p class="subtitle">Enduro Las Palmas // Talca 2026</p>
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs">
+        <button class="tab-btn active" onclick="openCategory('mujeres')">Mujeres Principiantes</button>
+        <button class="tab-btn" onclick="openCategory('c85')">85 CC</button>
+        <button class="tab-btn" onclick="openCategory('c65')">65 CC</button>
+        <button class="tab-btn" onclick="openCategory('c50')">50 CC</button>
+    </div>
+
+    <!-- MUJERES PRINCIPIANTES -->
+    <div id="mujeres" class="category-content active">
+        <div class="table-card">
+            <div class="table-header"><span class="table-title">Mujeres Principiantes</span></div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pos.</th><th>N°</th><th>Nombre</th><th>Vts.</th><th>R1</th><th>R2</th><th>R3</th><th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="pos-1">1</td><td>176</td><td>Florencia Cabrera</td><td>11</td><td>17:32.446</td><td>17:37.935</td><td>13:26.387</td><td class="total-time">48:36.768</td></tr>
+                        <tr><td>2</td><td>23</td><td>Antonella Oxa</td><td>11</td><td>18:16.167</td><td>17:39.951</td><td>12:58.902</td><td class="total-time">48:55.020</td></tr>
+                        <tr><td>3</td><td>18</td><td>Emilia Salas</td><td>11</td><td>18:01.093</td><td>17:51.940</td><td>13:19.141</td><td class="total-time">49:12.174</td></tr>
+                        <tr><td>4</td><td>785</td><td>Sara Gerbaud</td><td>11</td><td>19:20.515</td><td>18:28.147</td><td>13:55.049</td><td class="total-time">51:43.711</td></tr>
+                        <tr><td>5</td><td>17</td><td>Karolain Gonzalez</td><td>11</td><td>22:10.918</td><td>21:31.271</td><td>15:55.713</td><td class="total-time">59:37.902</td></tr>
+                        <tr><td>6</td><td>93</td><td>Tamara Bernales</td><td>11</td><td>22:23.280</td><td>22:15.095</td><td>15:53.863</td><td class="total-time">1:00:32.238</td></tr>
+                        <tr><td>7</td><td>204</td><td>Nicole Yañez</td><td>11</td><td>23:08.735</td><td>22:52.765</td><td>17:35.189</td><td class="total-time">1:03:36.689</td></tr>
+                        <tr><td>8</td><td>148</td><td>Camila Muñoz</td><td>11</td><td>24:47.870</td><td>23:05.691</td><td>17:01.939</td><td class="total-time">1:04:55.500</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- 85 CC -->
+    <div id="c85" class="category-content">
+        <div class="table-card">
+            <div class="table-header"><span class="table-title">Categoría 85 CC</span></div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pos.</th><th>N°</th><th>Nombre</th><th>Vts.</th><th>R1</th><th>R2</th><th>R3</th><th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="pos-1">1</td><td>131</td><td>Cristian Oxa</td><td>15</td><td>19:09.187</td><td>18:32.656</td><td>18:26.492</td><td class="total-time">56:08.335</td></tr>
+                        <tr><td>2</td><td>28</td><td>William Gonzalez</td><td>15</td><td>19:13.626</td><td>18:56.513</td><td>18:43.962</td><td class="total-time">56:54.101</td></tr>
+                        <tr><td>3</td><td>341</td><td>Martin Castro</td><td>15</td><td>19:12.077</td><td>19:04.714</td><td>18:56.741</td><td class="total-time">57:13.532</td></tr>
+                        <tr><td>4</td><td>314</td><td>Ezequiel Gomez</td><td>15</td><td>19:52.071</td><td>19:35.226</td><td>19:15.634</td><td class="total-time">58:42.931</td></tr>
+                        <tr><td>5</td><td>125</td><td>Cristobal Donoso</td><td>15</td><td>20:20.725</td><td>19:45.240</td><td>19:24.935</td><td class="total-time">59:30.900</td></tr>
+                        <tr><td>6</td><td>128</td><td>Agustin Torres</td><td>15</td><td>20:42.864</td><td>20:43.688</td><td>20:27.623</td><td class="total-time">1:01:54.175</td></tr>
+                        <tr><td>7</td><td>122</td><td>Vicente Corrales</td><td>15</td><td>22:04.590</td><td>21:11.351</td><td>21:18.738</td><td class="total-time">1:04:34.679</td></tr>
+                        <tr><td>8</td><td>89</td><td>Joaquin Garcia</td><td>9</td><td>19:08.744</td><td>18:45.253</td><td>19:01.249</td><td class="total-time">56:55.246</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- 65 CC -->
+    <div id="c65" class="category-content">
+        <div class="table-card">
+            <div class="table-header"><span class="table-title">Categoría 65 CC</span></div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pos.</th><th>N°</th><th>Nombre</th><th>Vts.</th><th>R1</th><th>R2</th><th>R3</th><th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="pos-1">1</td><td>11</td><td>Clemente Lobos</td><td>14</td><td>21:01.034</td><td>20:15.924</td><td>15:59.450</td><td class="total-time">57:16.408</td></tr>
+                        <tr><td>2</td><td>21</td><td>Santiago Veliz</td><td>14</td><td>21:17.990</td><td>20:48.590</td><td>16:15.939</td><td class="total-time">58:22.519</td></tr>
+                        <tr><td>3</td><td>58</td><td>Jorge Valdivia</td><td>14</td><td>22:06.295</td><td>21:31.084</td><td>17:12.623</td><td class="total-time">1:00:50.002</td></tr>
+                        <tr><td>4</td><td>22</td><td>Clemente Busto</td><td>14</td><td>22:39.838</td><td>22:37.911</td><td>18:09.856</td><td class="total-time">1:03:27.605</td></tr>
+                        <tr><td>5</td><td>15</td><td>Martin Calvo</td><td>14</td><td>22:58.400</td><td>22:59.253</td><td>18:29.882</td><td class="total-time">1:04:27.535</td></tr>
+                        <tr><td>6</td><td>213</td><td>Juan Pedro Duran</td><td>14</td><td>25:54.073</td><td>24:20.608</td><td>18:42.771</td><td class="total-time">1:08:57.452</td></tr>
+                        <tr><td>7</td><td>16</td><td>Juan Calvo</td><td>14</td><td>25:33.741</td><td>24:43.355</td><td>18:56.661</td><td class="total-time">1:09:13.757</td></tr>
+                        <tr><td>8</td><td>103</td><td>Jose Tomas Herrera</td><td>14</td><td>26:06.965</td><td>25:18.112</td><td>20:11.139</td><td class="total-time">1:11:36.216</td></tr>
+                        <tr><td>9</td><td>146</td><td>Jose Tomas Miranda</td><td>11</td><td>24:21.335</td><td>22:27.053</td><td>17:10.874</td><td class="total-time">1:03:59.262</td></tr>
+                        <tr><td>10</td><td>35</td><td>Juan Barros</td><td>10</td><td>22:50.580</td><td>22:55.170</td><td>17:33.134</td><td class="total-time">1:03:18.884</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- 50 CC -->
+    <div id="c50" class="category-content">
+        <div class="table-card">
+            <div class="table-header"><span class="table-title">Categoría 50 CC</span></div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pos.</th><th>N°</th><th>Nombre</th><th>Vts.</th><th>R1</th><th>R2</th><th>R3</th><th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="pos-1">1</td><td>7</td><td>Renato Vasquez</td><td>9</td><td>14:10.581</td><td>13:32.899</td><td>13:14.854</td><td class="total-time">40:58.334</td></tr>
+                        <tr><td>2</td><td>31</td><td>Benjamin Gallardo</td><td>9</td><td>14:58.891</td><td>14:04.054</td><td>14:17.238</td><td class="total-time">43:20.183</td></tr>
+                        <tr><td>3</td><td>115</td><td>Clemente Donoso</td><td>9</td><td>15:28.532</td><td>14:36.561</td><td>14:12.505</td><td class="total-time">44:17.598</td></tr>
+                        <tr><td>4</td><td>10</td><td>Santiago Sepulveda</td><td>9</td><td>16:54.570</td><td>14:47.856</td><td>16:13.543</td><td class="total-time">47:55.969</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        JOTAPPE MEDIA // CONTROL OPERATIVO 2026
+    </div>
+</div>
+
+<script>
+    function openCategory(catId) {
+        document.querySelectorAll('.category-content').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+        
+        document.getElementById(catId).classList.add('active');
+        event.currentTarget.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
